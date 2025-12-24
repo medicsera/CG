@@ -187,11 +187,11 @@ def get_user_input():
     # Ввод количества цветов
     while True:
         try:
-            colors_str = input("Введите макс. количество цветов (рек. 10-30): ")
+            colors_str = input("Введите макс. количество цветов (рек. 10/30/70/90): ")
             max_colors = int(colors_str)
-            if 2 <= max_colors <= 100:
+            if 2 <= max_colors <= 200:
                 break
-            print("Число должно быть от 2 до 100")
+            print("Число должно быть от 2 до 200")
         except ValueError:
             print("Введите целое число")
 
